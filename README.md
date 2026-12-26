@@ -1,142 +1,42 @@
-<!-- ===================== -->
-<!-- MAIN HEADER -->
-<!-- ===================== -->
-<p align="center">
-  <img 
-    src="https://capsule-render.vercel.app/api?type=cylinder&color=ffb6c1&height=180&section=header&text=Hi%20I'm%20Brooke&fontSize=40&fontColor=C2185B&animation=twinkling"
-  />
-</p>
-
-<!-- CUTE GIF UNDER HEADER -->
-<p align="center">
-  <img src="sakura.gif" width="850" />
-</p>
-
-
-
-
-
-
-
----
-
-<!-- ABOUT ME -->
-<p align="center">
-  <img 
-    src="https://capsule-render.vercel.app/api?type=cylinder&color=ffb6c1&height=90&section=header&text=About%20Me&fontSize=28&fontColor=C2185B"
-  />
-</p>
-
-<p align="center">
- I'm a Computer Science student at Kennesaw State University with interests in artificial intelligence, software development, and computer networking. I currently work as an IT Student Assistant at the Georgia Tech Research Institute, where I gain hands-on experience troubleshooting hardware and software systems. Through my coursework, research, and personal projects, I'm continuing to develop my programming skills and explore how technology can be applied to solve real-world problems.
-</p>
-
----
-
-<!-- PROJECTS -->
-<p align="center">
-  <img 
-    src="https://capsule-render.vercel.app/api?type=cylinder&color=ffb6c1&height=90&section=header&text=Projects&fontSize=28&fontColor=C2185B&"
-  />
-</p>
-
-<p>
-  • JabSense
-    -Machine learning-based boxing jab classification using computer vision and pose estimation.
-    -Technologies: Python, OpenCV, MediaPipe, scikit-learn
-    -Repository coming December 2026.
-  
-  • OwlFind
-    -A university lost-and-found web application featuring item reporting and matching functionality.
-    -Technologies: Python, FastAPI, HTML, CSS
-    -Repository coming December 2026.
-    
-  • TCP/UDP Web Streaming
-    -Multi-client webcam streaming over TCP and UDP for comparing network performance.
-    -Technologies: Python, OpenCV, Socket Programming
-    -Repository coming December 2026.
-  
-</p>
-
----
-
-<!-- COURSEWORK -->
-<p align="center">
-  <img 
-    src="https://capsule-render.vercel.app/api?type=cylinder&color=ffb6c1&height=90&section=header&text=Coursework&fontSize=28&fontColor=C2185B"
-  />
-</p>
-
-<p align="center">
-  📂 <a href="./CSE1321/">CSE 1321- Introduction to Python(Fall 2024-Spring 2024)</a>
-</p>
-
-<p align="center">
-  📁 <a href="./CSE1322/">CSE1322- Introduction to Java (Summer 2025) </a>
-</p>
-
-<p align="center">
-  📁 <a href="./CS3305/">CS3305- Data Structures (Fall 2025) </a>
-</p>
-
-<p align="center">
-  📁 <a href="./CS3503/">CS3503- Computer Organization and Architecture (Spring 2026) </a>
-</p>
-
-<p align="center">
-  📁 <a href="./CS3410/">CS3410- Intro to Database Systems (Spring 2026) </a>
-</p>
-
-
-
-
-
----
-
-<!-- SKILLS -->
-<p align="center">
-  <img 
-    src="https://capsule-render.vercel.app/api?type=cylinder&color=ffb6c1&height=90&section=header&text=Skills&fontSize=28&fontColor=C2185B"
-  />
-</p>
-
-<p align="center">
-
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="50" />
-  &nbsp;&nbsp;
-
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="50" />
-  &nbsp;&nbsp;
-
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="50" />
-  &nbsp;&nbsp;
-
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/r/r-original.svg" width="50" />
-  &nbsp;&nbsp;
-  <img src="fastapi.png" width="70"/>
-  &nbsp;&nbsp;
-  <img src="opencvlogo.png" width="70">
-  &nbsp;&nbsp;
-  <img src="scikitlearnlogo.png" width="70">
-  &nbsp;&nbsp;
-
-</p>
-
-
----
-
-<!-- CONTACT -->
-<p align="center">
-  <img 
-    src="https://capsule-render.vercel.app/api?type=cylinder&color=ffb6c1&height=90&section=header&text=Contact&fontSize=28&fontColor=C2185B&animation=twinkling"
-  />
-</p>
-
-<p align="center">
-  Email: brookealfred2005@gmail.com  
-  <br>
-  LinkedIn: https://linkedin.com/in/brookejordanalfred
-</p>
-
-
+<div align="center">
+  <img src="assets/galaxy-banner.svg" alt="Brooke Alfred — AI, machine learning and software engineering. Exploring the space between curiosity and computation." width="100%">
+</div>
+✦ About me
+I'm Brooke, a Computer Science student at Kennesaw State University and a student assistant at Georgia Tech Research Institute.
+I'm interested in artificial intelligence, machine learning, and computer vision, especially building intelligent systems that solve real-world problems.
+✦ Project constellation
+<div align="center">
+  <img src="assets/project-constellation.svg" alt="Project constellation connecting JabSense, TCP/UDP Streaming, and OwlFind" width="100%">
+</div>
+Project	What I built or explored
+JabSense	Machine learning and pose estimation to assess boxing jab technique using Python, OpenCV, MediaPipe and scikit-learn.
+OwlFind	A university lost-and-found web application built around a FastAPI backend.
+TCP/UDP Webcam Streaming	A live video streaming experiment comparing the performance of TCP and UDP using Python, sockets and OpenCV.
+Project repositories are not yet published.
+✦ My toolkit
+<div align="center">
+  <img src="assets/toolkit.svg" alt="Languages: Python, Java, C, SQL. AI and data: OpenCV, MediaPipe, scikit-learn, NumPy, pandas. Development: FastAPI, Git, HTML." width="100%">
+</div>
+✦ Academic archives
+<details>
+<summary><strong>Computer science coursework</strong></summary>
+Introduction to Python
+Introduction to Java
+Data Structures
+Computer Architecture
+Database Systems
+Software Engineering
+Data Communications and Networks
+Artificial Intelligence
+</details>
+<a href="https://github.com/bjalfred/bjalfred"><img src="assets/coursework-link.svg" alt="Browse academic coursework" width="260" height="46"></a>
+✦ Connect
+<div align="center">
+  <a href="https://www.linkedin.com/in/brookejordanalfred"><img src="assets/linkedin-link.svg" alt="LinkedIn" width="170" height="46"></a>
+  &nbsp;
+  <a href="https://github.com/bjalfred"><img src="assets/github-link.svg" alt="GitHub" width="170" height="46"></a>
+</div>
+<div align="center">
+  <img src="assets/galaxy-footer.svg" alt="Always in exploration" width="100%">
+</div>
 
