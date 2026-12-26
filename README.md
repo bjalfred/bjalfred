@@ -35,7 +35,7 @@ I am a Computer Science student at Kennesaw State University and an IT Student A
 
 </details>
 
-[View academic coursework](https://github.com/bjalfred/bjalfred)
+[View academic coursework](https://github.com/bjalfred/bjalfred/tree/main/coursework)
 
 ## Connect
 
