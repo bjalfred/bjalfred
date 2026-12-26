@@ -13,7 +13,8 @@ I am a Computer Science student at Kennesaw State University and an IT Student A
 | <img src="assets/jabsense-demo.png" width="220" alt="JabSense demo coming soon"> | <a href="https://youtu.be/cGpnnsekxuE"><img src="https://img.youtube.com/vi/cGpnnsekxuE/hqdefault.jpg" width="220" alt="OwlFind demo"></a> | <a href="https://youtu.be/lQa0zSFLfvc"><img src="https://img.youtube.com/vi/lQa0zSFLfvc/hqdefault.jpg" width="220" alt="TCP/UDP demo"></a> |
 | *Demo coming soon* | [Watch Demo](https://youtu.be/cGpnnsekxuE) | [Watch Demo](https://youtu.be/lQa0zSFLfvc) |
 | Machine learning and pose estimation for boxing technique assessment. | University lost-and-found web application.
-Collaboration with @Dborasik @AAYD1N @andersonalyssa207-git| Comparing network performance through live video streaming. |
+| Comparing network performance through live video streaming. |
+| | Collaboration with [@Dborasik](https://github.com/Dborasik), [@AAYD1N](https://github.com/AAYD1N), and [@andersonalyssa207-git](https://github.com/andersonalyssa207-git) | Collaboration with [@Mmerxy](https://github.com/Mmerxy), [@ajacob47](https://github.com/ajacob47), and [@Nborchuck](https://github.com/Nborchuck) |
 | Python · OpenCV · MediaPipe · scikit-learn | Python · FastAPI · HTML | Python · OpenCV · Sockets |
 
 ## Technical Skills
