@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="170" height="46" viewBox="0 0 170 46" role="img" aria-labelledby="title"><title id="title">GitHub</title>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#17192e"/><stop offset="1" stop-color="#251b40"/></linearGradient></defs>
+<rect x=".5" y=".5" width="169" height="45" rx="10" fill="url(#bg)" stroke="#66558d"/>
+<path d="M24 14Q25 22 33 23Q25 24 24 32Q23 24 15 23Q23 22 24 14Z" fill="#c7b2fa"/>
+<text x="88.0" y="28" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="600" fill="#eee8ff">GitHub</text>
+<path d="M144 28l9-9m-8 0h8v8" stroke="#bba4f9" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>
