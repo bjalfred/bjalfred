@@ -10,8 +10,7 @@ I am a Computer Science student at Kennesaw State University and an IT Student A
 
 | JabSense | OwlFind | TCP/UDP Streaming |
 | :---: | :---: | :---: |
-| <img src="assets/jabsense-demo.png" alt="JabSense demo coming soon" width="220"> | <img src="assets/owlfind-demo.png" alt="OwlFind demo coming soon" width="220"> | <img src="assets/tcp-udp-demo.png" alt="TCP/UDP Streaming demo coming soon" width="220"> |
-| *Demo coming soon* | *Demo coming soon* | *Demo coming soon* |
+| <img src="assets/jabsense-demo.png" width="220"> | <img src="assets/owlfind-demo.png" width="220"> | <a href="https://youtu.be/lQa0zSFLfvc"><img src="https://img.youtube.com/vi/lQa0zSFLfvc/hqdefault.jpg" width="220" alt="Watch TCP/UDP demo"></a> |
 | Machine learning and pose estimation for boxing technique assessment. | University lost-and-found web application. | Comparing network performance through live video streaming. |
 | Python · OpenCV · MediaPipe · scikit-learn | Python · FastAPI · HTML | Python · OpenCV · Sockets |
 
